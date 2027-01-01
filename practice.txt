@@ -1,3 +1,6 @@
 first commit
 second commit
 feature-branchで編集しました
+Pull Requetの練習をしています
+Pull Requestの作成練習をしています
+feature-branchからmainへの変更を確認しています
